@@ -1,0 +1,345 @@
+{
+  "name": "Crystal Tours",
+  "website": "https://crystaltour.in",
+  "website_status": "Official website reviewed for this demo build. Package names, durations, inclusions, terms, working hours and contact details are website listings only. Live tour, hotel, flight and visa availability, final quotes and booking confirmations must be confirmed directly with Crystal Tours.",
+  "facts": [
+    {
+      "key": "identity",
+      "value": "Crystal Tours is a tour and travel agency in Mumbai Central East, established in 2007, offering domestic and international tour packages, flight ticketing, hotel bookings, visa assistance, and local and international transfers.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage introduction and About page.",
+      "source_url": "https://crystaltour.in/about/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "The business describes itself this way; confirm current services directly with Crystal Tours."
+    },
+    {
+      "key": "about",
+      "value": "The About page says Crystal Tours was established in 2007 and that its services extend beyond ticketing for domestic and international travel, with personalised tour packages, hotel bookings and transfers. It describes 17 years of experience and a mission of exceptional, personalised travel experiences focused on quality, comfort and sustainability.",
+      "confidence": "verified_on_official_website",
+      "note": "About page introduction, vision and mission statements and 'Why Choose Crystal Tours' section.",
+      "source_url": "https://crystaltour.in/about/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "These are the business's own descriptions, not independently verified claims."
+    },
+    {
+      "key": "location",
+      "value": "Crystal Tours, 8th Floor, Office No. 10R, Navjivan Commercial Building No. 03, Dr. D. B. Marg, Mumbai Central East, Mumbai 400008.",
+      "confidence": "verified_on_official_website",
+      "note": "Address shown on the Contact page and in the site footer.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Confirm the office timing before visiting."
+    },
+    {
+      "key": "phone",
+      "value": "+91 9833971777",
+      "confidence": "verified_on_official_website",
+      "note": "Phone number listed on the Contact page and in the footer.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot place calls."
+    },
+    {
+      "key": "phone_alt",
+      "value": "+91 7700041742",
+      "confidence": "verified_on_official_website",
+      "note": "Second phone number listed on the Contact page and in the footer.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot place calls."
+    },
+    {
+      "key": "whatsapp",
+      "value": "+91 7208671777 and +91 7700041742",
+      "confidence": "verified_on_official_website",
+      "note": "WhatsApp Number block on the Contact page lists +91 7208671777 and +91 7700041742; the site footer labels +91 7700041742 and +91 9833971777 as phone and WhatsApp numbers.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype is not connected to WhatsApp and cannot send messages."
+    },
+    {
+      "key": "email",
+      "value": "bookings.crystaltour@gmail.com",
+      "confidence": "verified_on_official_website",
+      "note": "Email address shown on the Contact page and in the site footer.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot send email."
+    },
+    {
+      "key": "instagram",
+      "value": "https://www.instagram.com/crystaltours_/",
+      "confidence": "verified_on_official_website",
+      "note": "Instagram link in the site footer and on the Contact page.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot access or post to Instagram."
+    },
+    {
+      "key": "facebook",
+      "value": "https://www.facebook.com/people/Crystal-Tours/100054353478411/",
+      "confidence": "verified_on_official_website",
+      "note": "Facebook link in the site footer and on the Contact page.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot access or post to Facebook."
+    },
+    {
+      "key": "hours",
+      "value": "Working hours are Monday to Saturday, 09:00 AM to 07:00 PM, and Sunday is closed.",
+      "confidence": "verified_on_official_website",
+      "note": "Working Hours block shown in the footer of the reviewed pages.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Confirm current hours before visiting the Mumbai Central East office."
+    },
+    {
+      "key": "services",
+      "value": "Domestic and international tour packages, flight ticketing, hotel bookings, visa assistance, local and international transfers, personalised itineraries, and hotel deals.",
+      "confidence": "verified_on_official_website",
+      "note": "Homepage, About page services paragraph and the Hotels page.",
+      "source_url": "https://crystaltour.in/about/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Exact inclusions, availability and current pricing must be confirmed directly with Crystal Tours."
+    },
+    {
+      "key": "destinations_domestic",
+      "value": "Domestic destinations listed are Andaman & Nicobar Island, Goa, Gujarat, Himachal Pradesh, Hyderabad, Jammu & Kashmir, Karnataka, Kerala, Leh-Ladakh, Madhya Pradesh, Maharashtra, North East, Orissa, Rajasthan, Sikkim and Tamil Nadu.",
+      "confidence": "verified_on_official_website",
+      "note": "Destinations grid on the homepage and the Domestic Packages page.",
+      "source_url": "https://crystaltour.in/domestic-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "The listing shows destinations, not confirmed departure dates or seat availability."
+    },
+    {
+      "key": "destinations_international",
+      "value": "International destinations listed are Azerbaijan, Bali, Bhutan, Dubai, Malaysia, Maldives, Mauritius, Nepal, Singapore, Sri Lanka, Thailand and Vietnam.",
+      "confidence": "verified_on_official_website",
+      "note": "Destinations grid on the homepage and the International Packages page.",
+      "source_url": "https://crystaltour.in/international-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "The listing shows destinations, not confirmed departure dates or seat availability."
+    },
+    {
+      "key": "packages",
+      "value": "The Tour Packages page lists named itineraries with durations, including Vietnam Tour (07 Days 06 Nights), Discovery Vietnam With Ninh Binh (09 Days 08 Nights), Vietnam With Phu Quoc (10 Days 09 Nights), North East Triangle (14 Days 13 Nights), Udaipur Tour (6 Days 5 Nights), Divine Dwarka With Gir (07 Days 06 Nights), Mumbai Darshan Tour (03 Days 02 Nights), Whole of Rajasthan (12 Days 11 Nights), Golden Triangle Tour (06 Days 05 Nights), Kashmir Paradise Tour (07 Days 06 Nights), Kerala Delight (08 Days 07 Nights), Ooty–Mysore Delight (05 Days 04 Nights), Spiti Valley (13 Days 12 Nights) and The Ultimate Thai Getaway (14 Days 13 Nights), among others.",
+      "confidence": "verified_on_official_website",
+      "note": "Tour Packages page and the featured package cards on the homepage.",
+      "source_url": "https://crystaltour.in/tour-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Durations come from the website listings; itinerary details and inclusions vary by package and must be confirmed."
+    },
+    {
+      "key": "inclusions",
+      "value": "The reviewed domestic package pages list pick-up and drop from the arrival airport or railway station, accommodation with breakfast and dinner as per the itinerary, a private vehicle as per the itinerary with air conditioning off in hilly terrain and the vehicle not at disposal, and toll taxes, driver's allowance and parking charges. Exclusions listed are GST, airfare, railway fare, ferries and helicopter rides, optional activities, guide and entrance and camera fees, personal expenses, meals not mentioned, and any upgrades.",
+      "confidence": "verified_on_official_website",
+      "note": "Package Inclusion and Package Exclusion sections of the Kashmir Highlights and Uttarakhand Charm package pages.",
+      "source_url": "https://crystaltour.in/kashmir-highlights-lakes-peaks-and-valleys/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Inclusions differ by package and destination; ask Crystal Tours for the current package sheet."
+    },
+    {
+      "key": "pricing",
+      "value": "The reviewed website pages do not publish package prices. Package pages show 'Contact for further details' where a rate would appear, and the site says customised packages are quoted on enquiry.",
+      "confidence": "verified_on_official_website",
+      "note": "Tour Packages page, package detail pages and the Contact page enquiry form; no rupee or INR figures appear on the reviewed pages.",
+      "source_url": "https://crystaltour.in/tour-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "No price can be quoted here; Crystal Tours provides the rate for your dates and group size."
+    },
+    {
+      "key": "payment",
+      "value": "The Terms and Conditions page says bookings must be confirmed with a 50% advance payment, with the balance due 15 days before departure. No cheque payments are accepted on the day of departure, and a package is only considered booked once the advance payment is received.",
+      "confidence": "verified_on_official_website",
+      "note": "General Terms and Conditions and the Package Policy and Terms section of package pages.",
+      "source_url": "https://crystaltour.in/terms-conditions/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot take payments, deposits or issue receipts."
+    },
+    {
+      "key": "cancellation",
+      "value": "The cancellation policy lists charges of 25% of the total package cost 21 to 30 days before arrival, 50% at 15 to 21 days, 75% at 7 to 15 days, and 100% within 7 days of arrival or for a no-show. Cancellation requests must be submitted by email between 10:00 AM and 6:00 PM, and individual hotels may apply stricter policies with no refund once a booking is confirmed.",
+      "confidence": "verified_on_official_website",
+      "note": "Cancellation Policy section of the Terms and Conditions page.",
+      "source_url": "https://crystaltour.in/terms-conditions/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot cancel, reschedule or refund anything, and hotel-specific terms may differ."
+    },
+    {
+      "key": "booking",
+      "value": "Enquiries go through the website contact form, the Book Now forms on package pages, phone, email, WhatsApp or the Mumbai Central East office. The Terms page says only written confirmations are valid and verbal commitments will not be honoured.",
+      "confidence": "verified_on_official_website",
+      "note": "Contact page, package page enquiry forms and the Terms and Conditions page.",
+      "source_url": "https://crystaltour.in/contact/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "This prototype cannot check availability, reserve a seat or confirm a booking."
+    },
+    {
+      "key": "offers",
+      "value": "Package pages display a banner reading 'happy holiday Stay & Enjoy 15% off on all booking', but the reviewed pages publish no terms, eligibility rules, exclusions or end date for that offer.",
+      "confidence": "verified_on_official_website",
+      "note": "Promotional banner shown on package detail pages.",
+      "source_url": "https://crystaltour.in/kashmir-highlights-lakes-peaks-and-valleys/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "The banner terms and current validity must be confirmed directly with Crystal Tours."
+    },
+    {
+      "key": "hotels",
+      "value": "The Hotels page advertises exclusive hotel deals with Radisson five-star, Pride four-star and Sterling four-star hotels across India, and lists resorts in Mumbai, Lonavala, Karjat, Alibaug, Goa, Pune, Udaipur, Shimla, Alleppey, Munnar, Thekkady, Panchgani, Mahabaleshwar, Talegaon, Khandala, Palghar, Igatpuri and Silvasa.",
+      "confidence": "verified_on_official_website",
+      "note": "Hotels page hotel and resort listing.",
+      "source_url": "https://crystaltour.in/hotels/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Rates and room availability are confirmed on enquiry; this prototype cannot check them."
+    },
+    {
+      "key": "customisation",
+      "value": "The FAQ page says packages can be customised and that the team creates personalised itineraries around interests, budget and travel dates. It also says package inclusions vary and a detailed breakdown is provided before booking.",
+      "confidence": "verified_on_official_website",
+      "note": "FAQ page answers on customisation and package inclusions.",
+      "source_url": "https://crystaltour.in/faqs/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "The final customised itinerary and inclusions are confirmed by Crystal Tours in writing."
+    },
+    {
+      "key": "coverage",
+      "value": "Crystal Tours is based in Mumbai Central East and sells domestic tours within India and international tours to destinations in Asia, the Middle East and the Indian Ocean, including Dubai, Singapore, Thailand, Vietnam, Malaysia, Bali, Maldives, Mauritius, Sri Lanka, Nepal, Bhutan and Azerbaijan.",
+      "confidence": "verified_on_official_website",
+      "note": "Destinations lists and package pages.",
+      "source_url": "https://crystaltour.in/international-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Departure cities and routing are confirmed for each booking."
+    }
+  ],
+  "packages": [
+    {
+      "label": "Kashmir Highlights: Lakes, Peaks, and Valleys",
+      "includes": "07 days and 06 nights covering Sonmarg, Srinagar, Gulmarg and Pahalgam, with a Dal Lake houseboat night; includes pick-up and drop, accommodation with breakfast and dinner, a private vehicle as per itinerary, tolls, driver allowance and parking",
+      "where": "Jammu & Kashmir, India; arrival at Srinagar",
+      "price": "No price published; the website shows 'Contact for further details'",
+      "confidence": "verified_on_official_website",
+      "note": "Featured package card and the package detail page itinerary and inclusions.",
+      "source_url": "https://crystaltour.in/kashmir-highlights-lakes-peaks-and-valleys/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Website listing only. Confirm the current rate, hotels and availability with Crystal Tours."
+    },
+    {
+      "label": "The Uttarakhand Charm: Mussoorie & Nainital",
+      "includes": "05 days and 04 nights covering Mussoorie and Nainital; includes pick-up and drop, accommodation with breakfast and dinner, a private vehicle as per itinerary, tolls, driver allowance and parking",
+      "where": "Uttarakhand, India; arrival at Delhi or Dehradun",
+      "price": "No price published; the website shows 'Contact for further details'",
+      "confidence": "verified_on_official_website",
+      "note": "Featured package card and the package detail page itinerary and inclusions.",
+      "source_url": "https://crystaltour.in/the-uttarakhand-charm-mussoorie-nainital/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Website listing only. Confirm the current rate, hotels and availability with Crystal Tours."
+    },
+    {
+      "label": "Dubai Tour",
+      "includes": "05 days and 04 nights in Dubai; inclusions are listed on the package page and vary by package",
+      "where": "Dubai, United Arab Emirates",
+      "price": "No price published; rates are quoted on enquiry",
+      "confidence": "verified_on_official_website",
+      "note": "Dubai destination page package list.",
+      "source_url": "https://crystaltour.in/international-packages/dubai-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Website listing only. Confirm the current rate, hotels and availability with Crystal Tours."
+    },
+    {
+      "label": "Kerala Delight",
+      "includes": "08 days and 07 nights in Kerala; inclusions are listed on the package page and vary by package",
+      "where": "Kerala, India",
+      "price": "No price published; rates are quoted on enquiry",
+      "confidence": "verified_on_official_website",
+      "note": "Tour Packages page listing.",
+      "source_url": "https://crystaltour.in/tour-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Website listing only. Confirm the current rate, hotels and availability with Crystal Tours."
+    },
+    {
+      "label": "Golden Triangle Tour",
+      "includes": "06 days and 05 nights across the Golden Triangle circuit; inclusions are listed on the package page and vary by package",
+      "where": "Delhi, Agra and Jaipur, India",
+      "price": "No price published; rates are quoted on enquiry",
+      "confidence": "verified_on_official_website",
+      "note": "Tour Packages page listing.",
+      "source_url": "https://crystaltour.in/tour-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Website listing only. Confirm the current rate, hotels and availability with Crystal Tours."
+    },
+    {
+      "label": "The Ultimate Thai Getaway",
+      "includes": "14 days and 13 nights in Thailand; inclusions are listed on the package page and vary by package",
+      "where": "Thailand",
+      "price": "No price published; rates are quoted on enquiry",
+      "confidence": "verified_on_official_website",
+      "note": "Tour Packages page listing.",
+      "source_url": "https://crystaltour.in/tour-packages/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Website listing only. Confirm the current rate, hotels and availability with Crystal Tours."
+    }
+  ],
+  "promotions": [
+    {
+      "label": "15% off on all booking",
+      "amount": "15% off on all booking",
+      "confidence": "verified_on_official_website",
+      "note": "Promotional banner shown on package detail pages. No terms, eligibility rules, exclusions or end date are published.",
+      "source_url": "https://crystaltour.in/kashmir-highlights-lakes-peaks-and-valleys/",
+      "source_date": "2026-12-13",
+      "safe_to_state": true,
+      "caveat": "Describe it as a website banner only and ask the customer to confirm the current terms directly with Crystal Tours."
+    }
+  ],
+  "unknown_topics": [
+    "live tour, flight, hotel room and package availability",
+    "the final price for a specific destination, travel date, hotel category or group size",
+    "visa approval, visa processing time or country-specific document checklists",
+    "payment methods, deposit receipts, instalments and refund timelines",
+    "the exact cancellation outcome for a specific booking or service provider",
+    "terms, eligibility, exclusions and end date of the 15% off website banner",
+    "specific hotel names, star ratings, room categories and room sharing arrangements for a package",
+    "flight numbers, airlines, layovers and baggage allowances",
+    "fixed departure dates and guaranteed group departures",
+    "staff names or qualifications beyond the published business description",
+    "any contact details other than the published phone, WhatsApp, email and social links",
+    "human handoff, callbacks or transfers",
+    "price",
+    "availability",
+    "refund",
+    "payment",
+    "policy",
+    "offers",
+    "handoff",
+    "visa"
+  ]
+}

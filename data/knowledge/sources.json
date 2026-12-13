@@ -1,0 +1,80 @@
+[
+  {
+    "source": "https://crystaltour.in/",
+    "type": "official_website",
+    "notes": "Homepage reviewed: agency introduction, destination grid, featured packages, reasons to choose, contact numbers, email and social links.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/about/",
+    "type": "official_website",
+    "notes": "About page reviewed: establishment year, vision and mission, services paragraph, benefits list and working hours.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/contact/",
+    "type": "official_website",
+    "notes": "Contact page reviewed: office address, email, phone numbers, WhatsApp numbers, enquiry form and working hours.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/terms-conditions/",
+    "type": "official_website",
+    "notes": "Terms and Conditions page reviewed: 50% advance and balance 15 days before departure, cancellation charges grid, transport and liability clauses.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/faqs/",
+    "type": "official_website",
+    "notes": "FAQ page reviewed: tour types, customisation, domestic and international packages, package inclusions.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/tour-packages/",
+    "type": "official_website",
+    "notes": "Tour Packages page reviewed: named itineraries and durations with no published prices.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/domestic-packages/",
+    "type": "official_website",
+    "notes": "Domestic Packages page reviewed: domestic destination list.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/international-packages/",
+    "type": "official_website",
+    "notes": "International Packages page reviewed: international destination list.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/hotels/",
+    "type": "official_website",
+    "notes": "Hotels page reviewed: Radisson, Pride and Sterling hotel deals and the resort list across India.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/kashmir-highlights-lakes-peaks-and-valleys/",
+    "type": "official_website",
+    "notes": "Kashmir Highlights package page reviewed: 07 day itinerary, inclusions, exclusions, policy terms and the 15% off banner.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/the-uttarakhand-charm-mussoorie-nainital/",
+    "type": "official_website",
+    "notes": "Uttarakhand Charm package page reviewed: 05 day itinerary, inclusions, exclusions, policy terms and local taxi note.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/international-packages/dubai-packages/",
+    "type": "official_website",
+    "notes": "Dubai destination page reviewed: Dubai Tour and Dubai Escape packages with durations and no published prices.",
+    "fetched": "2026-12-13"
+  },
+  {
+    "source": "https://crystaltour.in/domestic-packages/goa-packages/",
+    "type": "official_website",
+    "notes": "Goa destination page reviewed: Goa Vibes package with duration and no published price.",
+    "fetched": "2026-12-13"
+  }
+]
